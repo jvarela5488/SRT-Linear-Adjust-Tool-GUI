@@ -324,7 +324,7 @@ output_button.pack(side="left")
 
 scale_label = tk.Label(
     main_frame,
-    text="Scale Factor"
+    text="Linear Scale Factor"
 )
 
 scale_label.pack(anchor="w")
